@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mylar 粉紅色（曲窄膠片）新 VS 舊拉桿設計扭力測試分析報告</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="nav-menu">
+        <div class="container">
+            <div class="nav-content">
+                <div class="nav-brand">扭力測試分析</div>
+                <ul class="nav-links">
+                    <li><a href="#overview">概述</a></li>
+                    <li><a href="#methodology">測試說明</a></li>
+                    <li><a href="#visualization">視覺分析</a></li>
+                    <li><a href="#statistics">統計對比</a></li>
+                    <li><a href="#conclusion">結論對比</a></li>
+                    <li><a href="#samples">樣品資料</a></li>
+                </ul>
+                <button class="nav-toggle" id="navToggle">☰</button>
+            </div>
+        </div>
+    </nav>
+
+    <header class="header" id="overview">
+        <div class="container">
+            <h1>Mylar 粉紅色（曲窄膠片）新 VS 舊拉桿設計扭力測試分析報告</h1>
+            <div>基於各20個樣品的扭力與圈數對比分析</div>
+            <div>新設計拉桿（配舊第二批次膠片）來自：生產中成品</div>
+            <div>舊設計拉桿（配舊第一批次膠片）來自：第一批成品倉存尾數</div>
+            <div>測試日期：2025.07.31</div>
+
+            <div class="header-stats">  
+                <div class="stat-card old-design">
+                    <h3>舊設計</h3>
+                    <div class="stat-value">8.75 kgf·cm</div>
+                    <div class="stat-label">平均峰值扭力</div>
+                    <div class="stat-sub">標準差: 0.70</div>
+                </div>
+                <div class="stat-card new-design">
+                    <h3>新設計</h3>
+                    <div class="stat-value">5.95 kgf·cm</div>
+                    <div class="stat-label">平均峰值扭力</div>
+                    <div class="stat-sub">標準差: 0.50</div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="section" id="methodology">
+            <div class="container">
+                <h2>測試說明</h2>
+                <div class="content-grid">
+                    <div class="card">
+                        <div class="card__body">
+                            <h3>測試方法</h3>
+                            <ul>
+                                <li>膠片剛開始收緊為開始點圈數為0，每0.5圈記錄一次扭力數值</li>
+                                <li>持續測試直至樣品失效，最後扭力“0”標識斷膠片</li>
+                                <li>記錄峰值扭力及對應圈數</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card__body">
+                            <h3>失效模式</h3>
+                            <div class="failure-modes">
+                                <div class="failure-mode old-design">
+                                    <strong>舊設計：</strong>主要表現為拉桿滑牙+膠片斷裂
+                                </div>
+                                <div class="failure-mode new-design">
+                                    <strong>新設計：</strong>主要表現為膠片斷裂
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="visualization">
+            <div class="container">
+                <h2>視覺化分析</h2>
+                <div class="chart-single">
+                    <div class="chart-card">
+                        <h3>新舊設計平均扭力-圈數曲線對比</h3>
+                        <div class="chart-container" style="position: relative; height: 400px;">
+                            <img src="https://ppl-ai-code-interpreter-files.s3.amazonaws.com/web/direct-files/3fe3640ac609ab213362cd5acb6237e9/d44f2cfc-ad3a-4bfe-85a0-14cf81edfb91/f9d754cc.png" 
+                                 alt="新舊設計平均扭力曲線對比" 
+                                 class="chart-image"
+                                 style="width: 100%; height: auto; max-height: 100%; object-fit: contain;">
+                        </div>
+                        <div class="chart-analysis">
+                            <p><strong>分析結果：</strong></p>
+                            <ul>
+                                <li>藍線代表舊設計平均表現，峰值扭力約8.75 kgf·cm，峰值第10圈開始出現</li>
+                                <li>紅線代表新設計平均性能，峰值扭力約5.95 kgf·cm，峰值第6圈開始出現</li>
+                                <li>兩條平均線清晰展示了設計改變對性能的影響</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="statistics">
+            <div class="container">
+                <h2>數據統計對比</h2>
+                <div class="tables-grid">
+                    <div class="table-container">
+                        <h3>峰值扭力統計 (kgf·cm)</h3>
+                        <table class="comparison-table">
+                            <thead>
+                                <tr>
+                                    <th>項目</th>
+                                    <th class="old-design">舊設計</th>
+                                    <th class="new-design">新設計</th>
+                                    <th>差異</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>平均值</td>
+                                    <td class="old-design">8.75</td>
+                                    <td class="new-design">5.95</td>
+                                    <td>-2.80</td>
+                                </tr>
+                                <tr>
+                                    <td>標準差</td>
+                                    <td class="old-design">0.70</td>
+                                    <td class="new-design">0.50</td>
+                                    <td>-0.20</td>
+                                </tr>
+                                <tr>
+                                    <td>最大值</td>
+                                    <td class="old-design">10.00</td>
+                                    <td class="new-design">7.00</td>
+                                    <td>-3.00</td>
+                                </tr>
+                                <tr>
+                                    <td>最小值</td>
+                                    <td class="old-design">8.00</td>
+                                    <td class="new-design">5.00</td>
+                                    <td>-3.00</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                        <div class="unit-note">*單位轉變：表格8kgf·cm=實際0.8kgf·cm</div>
+                    </div>
+
+                    <div class="table-container">
+                        <h3>峰值圈數統計</h3>
+                        <table class="comparison-table">
+                            <thead>
+                                <tr>
+                                    <th>項目</th>
+                                    <th class="old-design">舊設計</th>
+                                    <th class="new-design">新設計</th>
+                                    <th>差異</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>平均值</td>
+                                    <td class="old-design">14.03</td>
+                                    <td class="new-design">11.75</td>
+                                    <td>-2.28</td>
+                                </tr>
+                                <tr>
+                                    <td>標準差</td>
+                                    <td class="old-design">2.33</td>
+                                    <td class="new-design">1.03</td>
+                                    <td>-1.30</td>
+                                </tr>
+                                <tr>
+                                    <td>最大值</td>
+                                    <td class="old-design">18.50</td>
+                                    <td class="new-design">14.50</td>
+                                    <td>-4.00</td>
+                                </tr>
+                                <tr>
+                                    <td>最小值</td>
+                                    <td class="old-design">9.00</td>
+                                    <td class="new-design">9.50</td>
+                                    <td>+0.50</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="conclusion">
+            <div class="container">
+                <h2>詳細結論對比</h2>
+                <div class="conclusion-table-container">
+                    <table class="detailed-comparison-table">
+                        <thead>
+                            <tr>
+                                <th>比較項目</th>
+                                <th class="old-design">舊設計表現</th>
+                                <th class="new-design">新設計表現</th>
+                                <th>評估結果</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>峰值扭力性能</strong></td>
+                                <td class="old-design">
+                                    平均8.75 kgf·cm<br>
+                                    範圍8-10 kgf·cm
+                                </td>
+                                <td class="new-design">
+                                    平均5.95 kgf·cm<br>
+                                    範圍5-7 kgf·cm
+                                </td>
+                                <td>
+                                    <span class="status status--warning">舊設計較高</span><br>
+                                    差異2.8 kgf·cm (32%)
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><strong>性能穩定性</strong></td>
+                                <td class="old-design">
+                                    標準差0.70<br>
+                                    變異係數8.0%
+                                </td>
+                                <td class="new-design">
+                                    標準差0.50<br>
+                                    變異係數8.4%
+                                </td>
+                                <td>
+                                    <span class="status status--success">新設計較穩定</span><br>
+                                    穩定性提升28.6%
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><strong>失效模式</strong></td>
+                                <td class="old-design">
+                                    膠片斷裂與拉桿滑牙<br>
+                                    混合失效模式
+                                </td>
+                                <td class="new-design">
+                                    膠片斷裂<br>
+                                    一致失效模式
+                                </td>
+                                <td>
+                                    <span class="status status--info">各有特點</span><br>
+                                    新設計更可預測
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><strong>轉動圈數</strong></td>
+                                <td class="old-design">
+                                    平均14.03圈<br>
+                                    標準差2.33
+                                </td>
+                                <td class="new-design">
+                                    平均11.75圈<br>
+                                    標準差1.03
+                                </td>
+                                <td>
+                                    <span class="status status--info">舊設計較多圈數</span><br>
+                                    但新設計圈數更一致
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><strong>工程建議</strong></td>
+                                <td class="old-design">
+                                    適用於高扭力需求<br>
+                                    但失效模式不一致
+                                </td>
+                                <td class="new-design">
+                                    適用於穩定性需求<br>
+                                    失效模式較一致
+                                </td>
+                                <td>
+                                    <span class="status status--success">推薦新設計</span><br>
+                                    N/A
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="samples">
+            <div class="container">
+                <h2>樣品詳細資料</h2>
+                <div class="samples-grid">
+                    <div class="samples-container">
+                        <h3>舊設計樣品數據</h3>
+                        <div class="samples-table-container">
+                            <table class="samples-table">
+                                <thead>
+                                    <tr>
+                                        <th>樣品編號</th>
+                                        <th>峰值扭力 (kgf·cm)</th>
+                                        <th>峰值圈數</th>
+                                        <th>失效模式</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="oldSamples">
+                                    <!-- Will be populated by JavaScript -->
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <div class="samples-container">
+                        <h3>新設計樣品數據</h3>
+                        <div class="samples-table-container">
+                            <table class="samples-table">
+                                <thead>
+                                    <tr>
+                                        <th>樣品編號</th>
+                                        <th>峰值扭力 (kgf·cm)</th>
+                                        <th>峰值圈數</th>
+                                        <th>失效模式</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="newSamples">
+                                    <!-- Will be populated by JavaScript -->
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; Mylar 粉紅色（曲窄膠片）新 VS 舊拉桿設計扭力測試分析報告</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
